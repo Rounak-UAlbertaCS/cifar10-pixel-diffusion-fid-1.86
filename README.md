@@ -117,7 +117,6 @@ Both use batch size 256, dropout 0.13, Adam, gradient clipping at 1 and weight a
 **Rounak Mazumder**, M.Sc. Computing Science, University of Alberta. Course project for MM 811.
 
 - The idea of widening the input to 10 channels was suggested by the course supervisor.
-- Claude (Anthropic) was used as an assistant to write and debug code, run experiments and draft documentation.
 
 ## References
 
