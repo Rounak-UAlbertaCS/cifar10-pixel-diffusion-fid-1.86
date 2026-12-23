@@ -1,0 +1,3 @@
+snapshot_step,guide_step,guidance_weight,restarts,fid_10k,fid_50k
+220000,20000,0.2,2,4.012,1.957
+240000,20000,0.2,2,3.883,1.856
